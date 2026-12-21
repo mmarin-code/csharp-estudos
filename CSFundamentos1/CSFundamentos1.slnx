@@ -1,0 +1,23 @@
+<Solution>
+  <Project Path="1ConversaoTipos/ConversaoTipos1.csproj" Id="b2945407-7e9b-4ab7-895f-288bb2bffb76" />
+  <Project Path="Constantes1/Constantes1.csproj" Id="7b54264c-26cc-401d-9d75-b234d9169c76" />
+  <Project Path="EntradaDeDados/EntradaDeDados.csproj" Id="185d4a6c-7eb9-461e-ad90-4e5d1c32cb86" />
+  <Project Path="Identificadores/Identificadores.csproj" Id="aca09f74-d2f4-4b51-92d4-7e1aceaaf64b" />
+  <Project Path="InferenciaTipos1/InferenciaTipos1.csproj" Id="a73b4d71-b237-4f3c-b130-c0c6303ac7aa" />
+  <Project Path="NullableTypes1/NullableTypes1.csproj" Id="d2d78314-7cbb-4fd6-a221-2fa37f7444b8" />
+  <Project Path="OperadoresAritmeticos/OperadoresAritmeticos.csproj" Id="f889cc0b-149c-4bdc-850b-5c1806df9d4b" />
+  <Project Path="OperadoresAtribuicao1/OperadoresAtribuicao1.csproj" Id="0722b829-f21c-4a5d-ae92-a2fefced4e1b" />
+  <Project Path="OperadoresIncrementoDecremento1/OperadoresIncrementoDecremento1.csproj" Id="c0b4f6c0-19c6-47a8-873d-197c5838996f" />
+  <Project Path="OperadoresLogicos1/OperadoresLogicos1.csproj" Id="8cc7a4b2-1ea8-41ea-8800-13e496e56335" />
+  <Project Path="OperadoresRelacionais1/OperadoresRelacionais1.csproj" Id="73b3b661-8a05-4aa6-9347-f535684853c0" />
+  <Project Path="OperadorUniarioTernario1/OperadorUniarioTernario1.csproj" Id="383b2788-fa0b-477e-b93f-79c95c7fe97a" />
+  <Project Path="PrecedenciaOperadores1/PrecedenciaOperadores1.csproj" Id="2ce90983-9e13-4deb-ac72-983d0177ce9c" />
+  <Project Path="SaidaDados/SaidaDados1.csproj" Id="0695bbd7-e440-43d8-90a6-35649468eef7" />
+  <Project Path="SaidaDados2/SaidaDados2.csproj" Id="731bb962-2384-478f-a879-2b8d5440432f" />
+  <Project Path="TipoDateTime1/TipoDateTime1.csproj" Id="98ad6e80-1c91-4bc6-b6d3-3ce902dc0b65" />
+  <Project Path="TipoDeDados2/TiposDeDados2.csproj" Id="80c32640-4097-4a20-bd3b-ae1fd202e2b0" />
+  <Project Path="TipoReferenciaAnulaveis1/TipoReferenciaAnulaveis1.csproj" Id="1d79a56c-6a9d-40bc-aa9b-61f4d8f9d431" />
+  <Project Path="TiposDeDados1/TiposDeDados1.csproj" />
+  <Project Path="TiposDeDados3/TiposDeDados3.csproj" Id="e7da7c7d-b27a-46df-b0f6-806c46cb78e4" />
+  <Project Path="TiposDeDados4/TiposDeDados4.csproj" Id="b584fdec-2e0d-4e94-a2c9-0aadb2a5c1a6" />
+</Solution>
