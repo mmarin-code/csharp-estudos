@@ -1,0 +1,12 @@
+<Solution>
+  <Project Path="10Break_Continue/10Break_Continue.csproj" Id="ea6ea847-773b-4f47-89d5-4c42ba1e1560" />
+  <Project Path="2Estrutura_If_else/2Estrutura_If_else.csproj" />
+  <Project Path="3Estrutura_if_else_if/3Estrutura_if_else_if.csproj" />
+  <Project Path="4Estrutura_switch_case/4Estrutura_switch_case.csproj" />
+  <Project Path="6Repeticao_while/6Repeticao_while.csproj" Id="352cfcd5-e817-41cf-a93d-03eccf6b34c8" />
+  <Project Path="7Repeticao_do-while/7Repeticao_do-while.csproj" Id="d3bb52c5-181b-4400-bf99-66d49614118d" />
+  <Project Path="8Repeticao_for/8Repeticao_for.csproj" Id="e0b5d8e2-f9af-4f42-950e-c9789e1a812a" />
+  <Project Path="9Repeticao_for/9Repeticao_for.csproj" Id="b68a109b-05a7-4161-b19b-2910bbc7bfa7" />
+  <Project Path="EstruturasControle/1Estrutura_If.csproj" />
+  <Project Path="Repeticao_goto/5Repeticao_goto.csproj" Id="f5076745-4b3b-4c97-91a2-dbcb8115ea77" />
+</Solution>
